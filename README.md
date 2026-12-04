@@ -9,7 +9,7 @@
 
 ## AI-use disclosure
 
-This project was built with AI assistance: Replit's AI tools and ChatGPT for the app and test code, and Instinct for testing, documentation, the narrated demo video (synthetic voiceover), and the final write-ups. All content was directed and reviewed by the project author. The Honest status section below still accurately describes the submitted prototype.
+This project was built with AI assistance: Replit's AI tools and ChatGPT for the app, test code, and documentation, with a synthetic voiceover for the narrated demo video. All content was directed and reviewed by the project author. The Honest status section below still accurately describes the submitted prototype.
 
 ## Honest status
 
