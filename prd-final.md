@@ -72,4 +72,4 @@ If I continued: first, one live model call on one scenario so the token comparis
 
 ## AI-use disclosure
 
-This project was built with AI assistance: Replit's AI tools and ChatGPT for the app and test code, and Instinct for testing, documentation, and the final write-ups. The narrated demo video uses a synthetic voiceover. All content was directed and reviewed by me, and the limitations described above are stated as I understand them.
+This project was built with AI assistance: Replit's AI tools and ChatGPT for the app, test code, and documentation. The narrated demo video uses a synthetic voiceover. All content was directed and reviewed by me, and the limitations described above are stated as I understand them.
