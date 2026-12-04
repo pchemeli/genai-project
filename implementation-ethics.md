@@ -12,7 +12,7 @@ My understanding changed twice during the project. First, I started out wanting 
 
 ## Building with AI
 
-AI assistance built most of this project: Replit's AI tools and ChatGPT wrote the app and the test runner, and Instinct ran the tests and wrote much of the documentation. That help was real — the six-scenario demo, the autoplay and click-through modes, and the automated test script all came out of that loop in days, not weeks.
+AI assistance built most of this project: Replit's AI tools and ChatGPT wrote the app, the test runner, and much of the documentation. That help was real — the six-scenario demo, the autoplay and click-through modes, and the automated test script all came out of that loop in days, not weeks.
 
 AI also created problems. The Gemini integration it helped me build failed close to the deadline and had to be ripped out. And the checkpoint feedback showed that fast AI-generated work had outrun its own documentation: the TA could not find evidence of testing, because the tests existed only as a manual table, and took points off.
 
@@ -44,4 +44,4 @@ That applies directly to my ESTEEM capstone, Debriefing. The equivalent discipli
 
 ## AI-use disclosure
 
-This write-up was drafted with AI assistance (Instinct), from my project's actual history: the failed Gemini integration, the October 30 manual tests, the November 21 automated test run, and the checkpoint feedback from classmates and the TA. The decisions, the rejected suggestions, and the lessons described are mine, and I reviewed the final text for accuracy.
+This write-up was drafted with AI assistance, from my project's actual history: the failed Gemini integration, the October 30 manual tests, the November 21 automated test run, and the checkpoint feedback from classmates and the TA. The decisions, the rejected suggestions, and the lessons described are mine, and I reviewed the final text for accuracy.
